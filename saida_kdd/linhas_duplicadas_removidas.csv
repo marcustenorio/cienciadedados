@@ -1,0 +1,6 @@
+﻿age;workclass;fnlwgt;education;education_num;marital_status;occupation;relationship;race;sex;capital_gain;capital_loss;hours_per_week;native_country;income
+24;Private;194630;Bachelors;13;Never-married;Prof-specialty;Unmarried;White;Male;0;0;35;United-States;<=50K.
+37;Private;52870;Bachelors;13;Married-civ-spouse;Exec-managerial;Married;White;Male;0;0;40;United-States;<=50K.
+29;Private;36440;Bachelors;13;Never-married;Adm-clerical;Unmarried;White;Female;0;0;40;United-States;<=50K.
+30;Private;180317;Assoc-voc;11;Divorced;Machine-op-inspct;Unmarried;White;Male;0;0;40;United-States;<=50K.
+18;Self-emp-inc;378036;12th;8;Never-married;Farming-fishing;Unmarried;White;Male;0;0;10;United-States;<=50K.

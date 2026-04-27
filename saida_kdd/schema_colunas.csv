@@ -1,0 +1,9 @@
+﻿numericas;categoricas
+age;workclass
+fnlwgt;marital_status
+education_num;occupation
+capital_gain;relationship
+capital_loss;native_country
+hours_per_week;age_group
+capital_gain_log;hours_group
+capital_loss_log;
